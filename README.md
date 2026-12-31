@@ -1,6 +1,6 @@
 # Automação com Arduino — Controle de servomotores
 
-Simulação desenvolvida por Marco Caparra no curso de férias do ENIAC, em julho de 2025, na aula de automação do professor **Luiz Felipe Delgado (Luizinho)**. O desafio foi controlar dois servomotores com apenas dois botões e acompanhar a seleção em um LCD.
+Desenvolvi esta simulação no curso de férias do ENIAC, em julho de 2025, na aula de automação do professor **Luiz Felipe Delgado (Luizinho)**. O desafio foi controlar dois servomotores com apenas dois botões e acompanhar a seleção em um LCD.
 
 [Assistir à demonstração original no YouTube](https://youtu.be/DpEKYPZQdKw) · O YouTube indicou que o vídeo estava indisponível na última consulta.
 
